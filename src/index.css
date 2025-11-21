@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.img {
+  animation: mymove 4s infinite;
+  position: relative;
+}
+
+@keyframes mymove {
+  0% {
+    right: 0px;
+  }
+  25% {
+    right: 100px;
+  }
+  75% {
+    right: 50px;
+  }
+  100% {
+    right: 50px;
+  }
+}
